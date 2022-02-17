@@ -8,6 +8,7 @@ Resources to consider :
 * [OSCO project](https://osco.anatidaepho.be/)
 * [ITI](https://www.youtube.com/watch?v=SzVi9IS2SFY)
 * [Loading GPX into PostGIS](https://github.com/ryankdalton/gpx2postgis.py)
+* [Strava heatmap](https://medium.com/strava-engineering/the-global-heatmap-now-6x-hotter-23fc01d301de)
 
 
 
