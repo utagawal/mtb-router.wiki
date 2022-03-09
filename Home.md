@@ -10,7 +10,11 @@ Resources to consider :
 * [Loading GPX into PostGIS](https://github.com/ryankdalton/gpx2postgis.py)
 * [Strava heatmap](https://medium.com/strava-engineering/the-global-heatmap-now-6x-hotter-23fc01d301de)
 * [Strava local heatmap](https://github.com/remisalmon/strava-local-heatmap)
-* [Graphhopper PostGis datareader](https://georepublic.info/ja/blog/2018/graphhopper-with-postgis-data-reader/)
+
+* [Graphhopper PostGis datareader](https://georepublic.info/ja/blog/2018/graphhopper-with-postgis-data-reader/) : [Source code to extend GraphHopper core src](https://github.com/boldtrn/graphhopper-postgis)
+
+
+* [How to design better APIs](https://r.bluethl.net/how-to-design-better-apis)
 
 
 
